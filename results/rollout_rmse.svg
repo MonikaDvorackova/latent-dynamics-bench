@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="395" viewBox="0 0 800 395">
+<rect width="800" height="395" fill="white"/>
+<g font-family="sans-serif" fill="#222" font-size="13">
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold">Synthetic rollout error by horizon</text>
+<text x="400" y="49" text-anchor="middle">Mean per-trajectory RMSE · logarithmic scale</text>
+<path d="M75 300.00H735" stroke="#ddd"/><text x="65" y="304.00" text-anchor="end">0.001</text>
+<path d="M75 228.33H735" stroke="#ddd"/><text x="65" y="232.33" text-anchor="end">0.01</text>
+<path d="M75 156.67H735" stroke="#ddd"/><text x="65" y="160.67" text-anchor="end">0.1</text>
+<path d="M75 85.00H735" stroke="#ddd"/><text x="65" y="89.00" text-anchor="end">1</text>
+<text x="125.00" y="322" text-anchor="middle">15</text>
+<text x="315.00" y="322" text-anchor="middle">30</text>
+<text x="505.00" y="322" text-anchor="middle">60</text>
+<text x="695.00" y="322" text-anchor="middle">120</text>
+<polyline points="125.00,283.63 315.00,275.29 505.00,270.27 695.00,266.98" fill="none" stroke="#155eaa" stroke-width="3"/>
+<circle cx="125.00" cy="283.63" r="5" fill="#155eaa"/>
+<circle cx="315.00" cy="275.29" r="5" fill="#155eaa"/>
+<circle cx="505.00" cy="270.27" r="5" fill="#155eaa"/>
+<circle cx="695.00" cy="266.98" r="5" fill="#155eaa"/>
+<path d="M145 370h25" stroke="#155eaa" stroke-width="3"/><text x="178" y="374">Fitted linear model</text>
+<polyline points="125.00,116.25 315.00,108.60 505.00,103.49 695.00,100.47" fill="none" stroke="#b45309" stroke-width="3"/>
+<circle cx="125.00" cy="116.25" r="5" fill="#b45309"/>
+<circle cx="315.00" cy="108.60" r="5" fill="#b45309"/>
+<circle cx="505.00" cy="103.49" r="5" fill="#b45309"/>
+<circle cx="695.00" cy="100.47" r="5" fill="#b45309"/>
+<path d="M430 370h25" stroke="#b45309" stroke-width="3"/><text x="463" y="374">Persistence baseline</text>
+<text x="400" y="344" text-anchor="middle">Rollout horizon (steps)</text></g></svg>

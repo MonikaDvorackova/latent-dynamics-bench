@@ -26,3 +26,18 @@ This makes one narrow question reproducible: does the fitted linear transition m
 - RMSE summarizes state prediction error. It is not a policy-safety, planning-quality, or governance metric.
 
 See [Model-Based Evaluation Suite](https://github.com/MonikaDvorackova/model-based-eval-suite) for a separate toy evaluation that compares predicted and environment returns and can emit an AIGov Core evidence event.
+
+## Reproduced benchmark matrix
+
+Run `python3 benchmark_matrix.py` from the repository root (Python 3.12.16 used for the checked-in report). The script evaluates five independent training seeds, twenty held-out evaluation seed trajectories and four horizons, for 400 matrix cells. It exports [raw JSON](results/matrix.json), [CSV](results/matrix.csv) and a [log-scale plot](results/rollout_rmse.svg).
+
+![Synthetic rollout error by horizon, with persistence baseline](results/rollout_rmse.svg)
+
+| Horizon (steps) | Fitted model mean RMSE | Persistence mean RMSE | Paired model wins |
+| ---: | ---: | ---: | ---: |
+| 15 | 0.001692 | 0.366405 | 100/100 |
+| 30 | 0.002212 | 0.468454 | 100/100 |
+| 60 | 0.002599 | 0.552037 | 100/100 |
+| 120 | 0.002889 | 0.608369 | 100/100 |
+
+These are measured descriptive results for the known synthetic linear environment. Evaluation trajectories are reused across training seeds and nested across horizons, so 400 cells are **not** 400 independent replicates. The result is a reproducibility sanity check, not evidence of neural world-model performance or real-world planning validity.

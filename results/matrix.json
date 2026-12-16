@@ -1,0 +1,2880 @@
+{
+  "config": {
+    "evaluation_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "horizons": [
+      15,
+      30,
+      60,
+      120
+    ],
+    "training_seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ]
+  },
+  "limitations": [
+    "Synthetic one-dimensional linear system; no real environment or neural latent model.",
+    "Evaluation trajectories are reused across training seeds and nested across horizons. Matrix cells are not independent replicates.",
+    "Means describe this fixed grid; no inferential confidence intervals or claims about generalization."
+  ],
+  "provenance": {
+    "main_py_sha256": "9b909272e838aa9ec0582f29ba8021bcdae3aa5c29179a884b18ec4b08ccedb3",
+    "python": "3.12.16"
+  },
+  "rows": [
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2646370678296683,
+      "rollout_rmse": 0.0006607676539692545,
+      "seed": 0,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4412552909163278,
+      "rollout_rmse": 0.0020541555806692304,
+      "seed": 1,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4100212097793223,
+      "rollout_rmse": 0.001205218136033934,
+      "seed": 2,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.256478865250057,
+      "rollout_rmse": 0.0021919863898863805,
+      "seed": 3,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3405793747482701,
+      "rollout_rmse": 0.002337942652420585,
+      "seed": 4,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.5513763211769646,
+      "rollout_rmse": 0.0009413677171968873,
+      "seed": 5,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2795503686323476,
+      "rollout_rmse": 0.0005849918163149977,
+      "seed": 6,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6903987900383712,
+      "rollout_rmse": 0.0017014680461250062,
+      "seed": 7,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.21747944785756582,
+      "rollout_rmse": 0.0018120284826171516,
+      "seed": 8,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2896345958551817,
+      "rollout_rmse": 0.0012264991791614164,
+      "seed": 9,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.19531249576563423,
+      "rollout_rmse": 0.0007767654258390951,
+      "seed": 10,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.23425576293486272,
+      "rollout_rmse": 0.0007957305755128867,
+      "seed": 11,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2561324520709364,
+      "rollout_rmse": 0.0011946183483389399,
+      "seed": 12,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.26473560155204956,
+      "rollout_rmse": 0.0016381752931526002,
+      "seed": 13,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6047445660491378,
+      "rollout_rmse": 0.0022126607999305324,
+      "seed": 14,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.43259977194933613,
+      "rollout_rmse": 0.0011357223495308522,
+      "seed": 15,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.29557428835730565,
+      "rollout_rmse": 0.001535141826490388,
+      "seed": 16,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.33690044647468576,
+      "rollout_rmse": 0.0007653819349853133,
+      "seed": 17,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3262035744890751,
+      "rollout_rmse": 0.0025500666486077484,
+      "seed": 18,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.640235690179271,
+      "rollout_rmse": 0.0007517105259117852,
+      "seed": 19,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.32351223406838175,
+      "rollout_rmse": 0.0008752908676454154,
+      "seed": 0,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4451681534439166,
+      "rollout_rmse": 0.002302900826219379,
+      "seed": 1,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.7477100814650286,
+      "rollout_rmse": 0.001233612338866427,
+      "seed": 2,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5371918648687988,
+      "rollout_rmse": 0.002518239111171867,
+      "seed": 3,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5162320180610362,
+      "rollout_rmse": 0.0032139164446310254,
+      "seed": 4,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5130482171617423,
+      "rollout_rmse": 0.001074509333475117,
+      "seed": 5,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2899074863295707,
+      "rollout_rmse": 0.0005530699196232892,
+      "seed": 6,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5477821496516925,
+      "rollout_rmse": 0.003626243134270034,
+      "seed": 7,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2406487226628162,
+      "rollout_rmse": 0.0027430323790533437,
+      "seed": 8,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3148115784842654,
+      "rollout_rmse": 0.0021144150153036825,
+      "seed": 9,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27630391464897275,
+      "rollout_rmse": 0.0008577047327415132,
+      "seed": 10,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.41708268580722446,
+      "rollout_rmse": 0.001174078065552512,
+      "seed": 11,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3018482635682789,
+      "rollout_rmse": 0.0018330547572211957,
+      "seed": 12,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.6232461537755082,
+      "rollout_rmse": 0.003038615175098995,
+      "seed": 13,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.568352008259195,
+      "rollout_rmse": 0.0022537573507344145,
+      "seed": 14,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.545606617242944,
+      "rollout_rmse": 0.0010985464914028361,
+      "seed": 15,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27912867454235474,
+      "rollout_rmse": 0.0022993320605372877,
+      "seed": 16,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4222611071681801,
+      "rollout_rmse": 0.0008641194614233313,
+      "seed": 17,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5788512875679004,
+      "rollout_rmse": 0.0027332034223597596,
+      "seed": 18,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.8803916167211093,
+      "rollout_rmse": 0.002162352332654077,
+      "seed": 19,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.37025470271061106,
+      "rollout_rmse": 0.0014652433354767939,
+      "seed": 0,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6583067423624777,
+      "rollout_rmse": 0.0033262904259770227,
+      "seed": 1,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7029416013189684,
+      "rollout_rmse": 0.0014824628980757955,
+      "seed": 2,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 1.019084426340344,
+      "rollout_rmse": 0.0019826859927658215,
+      "seed": 3,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6447890195646804,
+      "rollout_rmse": 0.0025339230553101007,
+      "seed": 4,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5153412143961629,
+      "rollout_rmse": 0.0013591246566726598,
+      "seed": 5,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.418842970783752,
+      "rollout_rmse": 0.0006928777555153195,
+      "seed": 6,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.475080431607361,
+      "rollout_rmse": 0.004152611730481072,
+      "seed": 7,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5527710878955236,
+      "rollout_rmse": 0.0030124479916801895,
+      "seed": 8,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5197015259211533,
+      "rollout_rmse": 0.002811892715234326,
+      "seed": 9,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.34050386718100206,
+      "rollout_rmse": 0.0012601319739380383,
+      "seed": 10,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3963379189651327,
+      "rollout_rmse": 0.0020115806272853567,
+      "seed": 11,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3602298891736015,
+      "rollout_rmse": 0.0026479367456623917,
+      "seed": 12,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6870880868959033,
+      "rollout_rmse": 0.0022911628203116704,
+      "seed": 13,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.563760535507029,
+      "rollout_rmse": 0.0024916867836922143,
+      "seed": 14,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7186554410543817,
+      "rollout_rmse": 0.0009571819740658557,
+      "seed": 15,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.31041848440400854,
+      "rollout_rmse": 0.002383875553884334,
+      "seed": 16,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.4548964356397493,
+      "rollout_rmse": 0.0007793255467735557,
+      "seed": 17,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6007384991955697,
+      "rollout_rmse": 0.0022703829822418938,
+      "seed": 18,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7309878560723304,
+      "rollout_rmse": 0.0023732578602503195,
+      "seed": 19,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4509488617885253,
+      "rollout_rmse": 0.0017490948958252797,
+      "seed": 0,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.883029682251841,
+      "rollout_rmse": 0.0025333696352670748,
+      "seed": 1,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8551690923202767,
+      "rollout_rmse": 0.0016550578943692377,
+      "seed": 2,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.9716502492071466,
+      "rollout_rmse": 0.0018409748334615628,
+      "seed": 3,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6018984715848881,
+      "rollout_rmse": 0.002807180497766157,
+      "seed": 4,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4853871888900258,
+      "rollout_rmse": 0.0019460244122100304,
+      "seed": 5,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6089972916873457,
+      "rollout_rmse": 0.001541868612452239,
+      "seed": 6,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5457944024696881,
+      "rollout_rmse": 0.003385181847694911,
+      "seed": 7,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.49453792148650005,
+      "rollout_rmse": 0.0032974225423122675,
+      "seed": 8,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.43055280338271673,
+      "rollout_rmse": 0.0032398479096351998,
+      "seed": 9,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5308763059306921,
+      "rollout_rmse": 0.002631743500497506,
+      "seed": 10,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4087663243154059,
+      "rollout_rmse": 0.0025623557642865955,
+      "seed": 11,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4084045373322038,
+      "rollout_rmse": 0.00302839575811551,
+      "seed": 12,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6411364304851127,
+      "rollout_rmse": 0.0025885064438838923,
+      "seed": 13,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6301200964497362,
+      "rollout_rmse": 0.0032617357492098296,
+      "seed": 14,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8167150646241751,
+      "rollout_rmse": 0.0013654934121291565,
+      "seed": 15,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.42272051177834286,
+      "rollout_rmse": 0.003204024157156226,
+      "seed": 16,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.39620156652798877,
+      "rollout_rmse": 0.0011930750434478385,
+      "seed": 17,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.7399503346726264,
+      "rollout_rmse": 0.002257563982718911,
+      "seed": 18,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8445257845435868,
+      "rollout_rmse": 0.003354702724382869,
+      "seed": 19,
+      "training_seed": 2026
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2646370678296683,
+      "rollout_rmse": 0.0013611182261134063,
+      "seed": 0,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4412552909163278,
+      "rollout_rmse": 0.0014955751415104284,
+      "seed": 1,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4100212097793223,
+      "rollout_rmse": 0.0014313188535908005,
+      "seed": 2,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.256478865250057,
+      "rollout_rmse": 0.001733145072175808,
+      "seed": 3,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3405793747482701,
+      "rollout_rmse": 0.002230089452106967,
+      "seed": 4,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.5513763211769646,
+      "rollout_rmse": 0.0007874433485759298,
+      "seed": 5,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2795503686323476,
+      "rollout_rmse": 0.001417942367414479,
+      "seed": 6,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6903987900383712,
+      "rollout_rmse": 0.002894961711080293,
+      "seed": 7,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.21747944785756582,
+      "rollout_rmse": 0.0017270261595762923,
+      "seed": 8,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2896345958551817,
+      "rollout_rmse": 0.001983136171504056,
+      "seed": 9,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.19531249576563423,
+      "rollout_rmse": 0.001297929075761711,
+      "seed": 10,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.23425576293486272,
+      "rollout_rmse": 0.0015514082323410403,
+      "seed": 11,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2561324520709364,
+      "rollout_rmse": 0.00180586578371599,
+      "seed": 12,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.26473560155204956,
+      "rollout_rmse": 0.0020405409422918986,
+      "seed": 13,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6047445660491378,
+      "rollout_rmse": 0.0012262156784121846,
+      "seed": 14,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.43259977194933613,
+      "rollout_rmse": 0.0013993246332754136,
+      "seed": 15,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.29557428835730565,
+      "rollout_rmse": 0.002103390704855137,
+      "seed": 16,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.33690044647468576,
+      "rollout_rmse": 0.001411624840785245,
+      "seed": 17,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3262035744890751,
+      "rollout_rmse": 0.001735820831818394,
+      "seed": 18,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.640235690179271,
+      "rollout_rmse": 0.0021976620238326884,
+      "seed": 19,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.32351223406838175,
+      "rollout_rmse": 0.0012842505952701793,
+      "seed": 0,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4451681534439166,
+      "rollout_rmse": 0.00243517348073756,
+      "seed": 1,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.7477100814650286,
+      "rollout_rmse": 0.0022711308839030745,
+      "seed": 2,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5371918648687988,
+      "rollout_rmse": 0.0019667180255048436,
+      "seed": 3,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5162320180610362,
+      "rollout_rmse": 0.002265304383206763,
+      "seed": 4,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5130482171617423,
+      "rollout_rmse": 0.002167247254698666,
+      "seed": 5,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2899074863295707,
+      "rollout_rmse": 0.001833599604907437,
+      "seed": 6,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5477821496516925,
+      "rollout_rmse": 0.0031976375645129135,
+      "seed": 7,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2406487226628162,
+      "rollout_rmse": 0.0028148200003584,
+      "seed": 8,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3148115784842654,
+      "rollout_rmse": 0.002580339527792662,
+      "seed": 9,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27630391464897275,
+      "rollout_rmse": 0.0017564525725940767,
+      "seed": 10,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.41708268580722446,
+      "rollout_rmse": 0.0025201682648915594,
+      "seed": 11,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3018482635682789,
+      "rollout_rmse": 0.0025395914127812015,
+      "seed": 12,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.6232461537755082,
+      "rollout_rmse": 0.0022364656572327634,
+      "seed": 13,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.568352008259195,
+      "rollout_rmse": 0.002251943478837045,
+      "seed": 14,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.545606617242944,
+      "rollout_rmse": 0.0019183508427879953,
+      "seed": 15,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27912867454235474,
+      "rollout_rmse": 0.002481881816966297,
+      "seed": 16,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4222611071681801,
+      "rollout_rmse": 0.0016079430961373532,
+      "seed": 17,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5788512875679004,
+      "rollout_rmse": 0.002018534277678484,
+      "seed": 18,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.8803916167211093,
+      "rollout_rmse": 0.003075659553165611,
+      "seed": 19,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.37025470271061106,
+      "rollout_rmse": 0.0019015536212278633,
+      "seed": 0,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6583067423624777,
+      "rollout_rmse": 0.002924699309207421,
+      "seed": 1,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7029416013189684,
+      "rollout_rmse": 0.0022097986538054597,
+      "seed": 2,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 1.019084426340344,
+      "rollout_rmse": 0.0019159005242838016,
+      "seed": 3,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6447890195646804,
+      "rollout_rmse": 0.002592633752889599,
+      "seed": 4,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5153412143961629,
+      "rollout_rmse": 0.002677498337749062,
+      "seed": 5,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.418842970783752,
+      "rollout_rmse": 0.0023014252047971868,
+      "seed": 6,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.475080431607361,
+      "rollout_rmse": 0.003411425904657251,
+      "seed": 7,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5527710878955236,
+      "rollout_rmse": 0.0027620074766816554,
+      "seed": 8,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5197015259211533,
+      "rollout_rmse": 0.0034052677987157164,
+      "seed": 9,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.34050386718100206,
+      "rollout_rmse": 0.0026424948506854743,
+      "seed": 10,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3963379189651327,
+      "rollout_rmse": 0.0026457134116252153,
+      "seed": 11,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3602298891736015,
+      "rollout_rmse": 0.003049063475049682,
+      "seed": 12,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6870880868959033,
+      "rollout_rmse": 0.0026831127727890143,
+      "seed": 13,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.563760535507029,
+      "rollout_rmse": 0.0029688037390419907,
+      "seed": 14,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7186554410543817,
+      "rollout_rmse": 0.0024247803061491387,
+      "seed": 15,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.31041848440400854,
+      "rollout_rmse": 0.002841479560542714,
+      "seed": 16,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.4548964356397493,
+      "rollout_rmse": 0.0019514533938289212,
+      "seed": 17,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6007384991955697,
+      "rollout_rmse": 0.0026244861012901964,
+      "seed": 18,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7309878560723304,
+      "rollout_rmse": 0.003064335222158883,
+      "seed": 19,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4509488617885253,
+      "rollout_rmse": 0.002039690465159526,
+      "seed": 0,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.883029682251841,
+      "rollout_rmse": 0.002806037842615947,
+      "seed": 1,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8551690923202767,
+      "rollout_rmse": 0.0026441354165091043,
+      "seed": 2,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.9716502492071466,
+      "rollout_rmse": 0.002341646121309243,
+      "seed": 3,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6018984715848881,
+      "rollout_rmse": 0.003262166204077407,
+      "seed": 4,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4853871888900258,
+      "rollout_rmse": 0.002956469638950126,
+      "seed": 5,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6089972916873457,
+      "rollout_rmse": 0.002765098943497653,
+      "seed": 6,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5457944024696881,
+      "rollout_rmse": 0.003253741115908596,
+      "seed": 7,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.49453792148650005,
+      "rollout_rmse": 0.003322248988265382,
+      "seed": 8,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.43055280338271673,
+      "rollout_rmse": 0.0033843890300431856,
+      "seed": 9,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5308763059306921,
+      "rollout_rmse": 0.00325922779013755,
+      "seed": 10,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4087663243154059,
+      "rollout_rmse": 0.003134206527207309,
+      "seed": 11,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4084045373322038,
+      "rollout_rmse": 0.0032933853165813217,
+      "seed": 12,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6411364304851127,
+      "rollout_rmse": 0.0031856424296981592,
+      "seed": 13,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6301200964497362,
+      "rollout_rmse": 0.0032657375851756596,
+      "seed": 14,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8167150646241751,
+      "rollout_rmse": 0.002711364909667816,
+      "seed": 15,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.42272051177834286,
+      "rollout_rmse": 0.003482497445301702,
+      "seed": 16,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.39620156652798877,
+      "rollout_rmse": 0.00262136794223872,
+      "seed": 17,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.7399503346726264,
+      "rollout_rmse": 0.002783559777077757,
+      "seed": 18,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8445257845435868,
+      "rollout_rmse": 0.003466466871772912,
+      "seed": 19,
+      "training_seed": 2027
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2646370678296683,
+      "rollout_rmse": 0.003217663506792413,
+      "seed": 0,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4412552909163278,
+      "rollout_rmse": 0.0002559519227632202,
+      "seed": 1,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4100212097793223,
+      "rollout_rmse": 0.0038444406504983377,
+      "seed": 2,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.256478865250057,
+      "rollout_rmse": 0.0010300071576853662,
+      "seed": 3,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3405793747482701,
+      "rollout_rmse": 0.0021446246730016452,
+      "seed": 4,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.5513763211769646,
+      "rollout_rmse": 0.004582987428166832,
+      "seed": 5,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2795503686323476,
+      "rollout_rmse": 0.002734487555818604,
+      "seed": 6,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6903987900383712,
+      "rollout_rmse": 0.002899210227751214,
+      "seed": 7,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.21747944785756582,
+      "rollout_rmse": 0.0005266263711709424,
+      "seed": 8,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2896345958551817,
+      "rollout_rmse": 0.00031842158603547535,
+      "seed": 9,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.19531249576563423,
+      "rollout_rmse": 0.00187341179321382,
+      "seed": 10,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.23425576293486272,
+      "rollout_rmse": 0.001417742259989646,
+      "seed": 11,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2561324520709364,
+      "rollout_rmse": 0.00035741766359064674,
+      "seed": 12,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.26473560155204956,
+      "rollout_rmse": 0.0009860862108211205,
+      "seed": 13,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6047445660491378,
+      "rollout_rmse": 0.000297512061555401,
+      "seed": 14,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.43259977194933613,
+      "rollout_rmse": 0.003797271133459204,
+      "seed": 15,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.29557428835730565,
+      "rollout_rmse": 0.0009654252308750593,
+      "seed": 16,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.33690044647468576,
+      "rollout_rmse": 0.00237086474303384,
+      "seed": 17,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3262035744890751,
+      "rollout_rmse": 0.0014598562577301567,
+      "seed": 18,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.640235690179271,
+      "rollout_rmse": 0.0019322434464912213,
+      "seed": 19,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.32351223406838175,
+      "rollout_rmse": 0.0058357473270706575,
+      "seed": 0,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4451681534439166,
+      "rollout_rmse": 0.00048526659934777663,
+      "seed": 1,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.7477100814650286,
+      "rollout_rmse": 0.004333807504240893,
+      "seed": 2,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5371918648687988,
+      "rollout_rmse": 0.001253447552989042,
+      "seed": 3,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5162320180610362,
+      "rollout_rmse": 0.0018757265084648335,
+      "seed": 4,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5130482171617423,
+      "rollout_rmse": 0.004435361178187424,
+      "seed": 5,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2899074863295707,
+      "rollout_rmse": 0.003967106720764857,
+      "seed": 6,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5477821496516925,
+      "rollout_rmse": 0.0037021059872594116,
+      "seed": 7,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2406487226628162,
+      "rollout_rmse": 0.0019446510066767864,
+      "seed": 8,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3148115784842654,
+      "rollout_rmse": 0.0005917149354054444,
+      "seed": 9,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27630391464897275,
+      "rollout_rmse": 0.0032074709101085337,
+      "seed": 10,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.41708268580722446,
+      "rollout_rmse": 0.001570476056348266,
+      "seed": 11,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3018482635682789,
+      "rollout_rmse": 0.0003643352809249375,
+      "seed": 12,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.6232461537755082,
+      "rollout_rmse": 0.0015562046532340383,
+      "seed": 13,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.568352008259195,
+      "rollout_rmse": 0.00045499495405468466,
+      "seed": 14,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.545606617242944,
+      "rollout_rmse": 0.004774010027494843,
+      "seed": 15,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27912867454235474,
+      "rollout_rmse": 0.0007874883475717064,
+      "seed": 16,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4222611071681801,
+      "rollout_rmse": 0.003647376352956552,
+      "seed": 17,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5788512875679004,
+      "rollout_rmse": 0.0013496180668848756,
+      "seed": 18,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.8803916167211093,
+      "rollout_rmse": 0.002031246991887883,
+      "seed": 19,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.37025470271061106,
+      "rollout_rmse": 0.007031510885743417,
+      "seed": 0,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6583067423624777,
+      "rollout_rmse": 0.0020221094754543337,
+      "seed": 1,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7029416013189684,
+      "rollout_rmse": 0.005277880988273819,
+      "seed": 2,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 1.019084426340344,
+      "rollout_rmse": 0.004514120519766279,
+      "seed": 3,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6447890195646804,
+      "rollout_rmse": 0.0027867102199032752,
+      "seed": 4,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5153412143961629,
+      "rollout_rmse": 0.0037818046471677774,
+      "seed": 5,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.418842970783752,
+      "rollout_rmse": 0.0046637891243312525,
+      "seed": 6,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.475080431607361,
+      "rollout_rmse": 0.0034750255811633714,
+      "seed": 7,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5527710878955236,
+      "rollout_rmse": 0.0021778014360091975,
+      "seed": 8,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5197015259211533,
+      "rollout_rmse": 0.0018288891587876983,
+      "seed": 9,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.34050386718100206,
+      "rollout_rmse": 0.0028748146210353796,
+      "seed": 10,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3963379189651327,
+      "rollout_rmse": 0.002005790914009923,
+      "seed": 11,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3602298891736015,
+      "rollout_rmse": 0.0008896658830988361,
+      "seed": 12,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6870880868959033,
+      "rollout_rmse": 0.0030572052889983026,
+      "seed": 13,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.563760535507029,
+      "rollout_rmse": 0.0008959924711181406,
+      "seed": 14,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7186554410543817,
+      "rollout_rmse": 0.0047998035288391045,
+      "seed": 15,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.31041848440400854,
+      "rollout_rmse": 0.0009785369100230833,
+      "seed": 16,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.4548964356397493,
+      "rollout_rmse": 0.005237272926838462,
+      "seed": 17,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6007384991955697,
+      "rollout_rmse": 0.0017963613012277238,
+      "seed": 18,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7309878560723304,
+      "rollout_rmse": 0.0019333522131073303,
+      "seed": 19,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4509488617885253,
+      "rollout_rmse": 0.007760366872468905,
+      "seed": 0,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.883029682251841,
+      "rollout_rmse": 0.003640044802726891,
+      "seed": 1,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8551690923202767,
+      "rollout_rmse": 0.006275374424581398,
+      "seed": 2,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.9716502492071466,
+      "rollout_rmse": 0.005724757480625654,
+      "seed": 3,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6018984715848881,
+      "rollout_rmse": 0.0026344479854202817,
+      "seed": 4,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4853871888900258,
+      "rollout_rmse": 0.002928732375314273,
+      "seed": 5,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6089972916873457,
+      "rollout_rmse": 0.003874912534184176,
+      "seed": 6,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5457944024696881,
+      "rollout_rmse": 0.0031249601490589618,
+      "seed": 7,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.49453792148650005,
+      "rollout_rmse": 0.002354346088520968,
+      "seed": 8,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.43055280338271673,
+      "rollout_rmse": 0.0019017147863439044,
+      "seed": 9,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5308763059306921,
+      "rollout_rmse": 0.002358616463754698,
+      "seed": 10,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4087663243154059,
+      "rollout_rmse": 0.0018030133121662436,
+      "seed": 11,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4084045373322038,
+      "rollout_rmse": 0.0012931240450270217,
+      "seed": 12,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6411364304851127,
+      "rollout_rmse": 0.0030061238621690405,
+      "seed": 13,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6301200964497362,
+      "rollout_rmse": 0.0016008426990937342,
+      "seed": 14,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8167150646241751,
+      "rollout_rmse": 0.003929740078801211,
+      "seed": 15,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.42272051177834286,
+      "rollout_rmse": 0.0022962999794405403,
+      "seed": 16,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.39620156652798877,
+      "rollout_rmse": 0.004374175038780836,
+      "seed": 17,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.7399503346726264,
+      "rollout_rmse": 0.0022506721734089036,
+      "seed": 18,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8445257845435868,
+      "rollout_rmse": 0.002592992544149,
+      "seed": 19,
+      "training_seed": 2028
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2646370678296683,
+      "rollout_rmse": 0.003145263010771121,
+      "seed": 0,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4412552909163278,
+      "rollout_rmse": 0.0012119075557176465,
+      "seed": 1,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4100212097793223,
+      "rollout_rmse": 0.00394212873301806,
+      "seed": 2,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.256478865250057,
+      "rollout_rmse": 0.002161395691425891,
+      "seed": 3,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3405793747482701,
+      "rollout_rmse": 0.003550911199614556,
+      "seed": 4,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.5513763211769646,
+      "rollout_rmse": 0.004814522786237764,
+      "seed": 5,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2795503686323476,
+      "rollout_rmse": 0.0025412176314291803,
+      "seed": 6,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6903987900383712,
+      "rollout_rmse": 0.004444030524133394,
+      "seed": 7,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.21747944785756582,
+      "rollout_rmse": 0.0015467096417818536,
+      "seed": 8,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2896345958551817,
+      "rollout_rmse": 0.0012481070568671922,
+      "seed": 9,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.19531249576563423,
+      "rollout_rmse": 0.0014463839778951241,
+      "seed": 10,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.23425576293486272,
+      "rollout_rmse": 0.0009189876469034551,
+      "seed": 11,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2561324520709364,
+      "rollout_rmse": 0.0006231756953156764,
+      "seed": 12,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.26473560155204956,
+      "rollout_rmse": 0.0020232124600993947,
+      "seed": 13,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6047445660491378,
+      "rollout_rmse": 0.000803057286770063,
+      "seed": 14,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.43259977194933613,
+      "rollout_rmse": 0.0038714044840928415,
+      "seed": 15,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.29557428835730565,
+      "rollout_rmse": 0.0020322243171172873,
+      "seed": 16,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.33690044647468576,
+      "rollout_rmse": 0.002099422773650954,
+      "seed": 17,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3262035744890751,
+      "rollout_rmse": 0.002713419036335634,
+      "seed": 18,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.640235690179271,
+      "rollout_rmse": 0.001750688895859427,
+      "seed": 19,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.32351223406838175,
+      "rollout_rmse": 0.006068931677470229,
+      "seed": 0,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4451681534439166,
+      "rollout_rmse": 0.0017298639298779543,
+      "seed": 1,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.7477100814650286,
+      "rollout_rmse": 0.004281830785539962,
+      "seed": 2,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5371918648687988,
+      "rollout_rmse": 0.0016996827343228966,
+      "seed": 3,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5162320180610362,
+      "rollout_rmse": 0.0032312295442031127,
+      "seed": 4,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5130482171617423,
+      "rollout_rmse": 0.004440052560313854,
+      "seed": 5,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2899074863295707,
+      "rollout_rmse": 0.003733222899303591,
+      "seed": 6,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5477821496516925,
+      "rollout_rmse": 0.0058652756866830035,
+      "seed": 7,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2406487226628162,
+      "rollout_rmse": 0.0036253516810975384,
+      "seed": 8,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3148115784842654,
+      "rollout_rmse": 0.0019141658457432753,
+      "seed": 9,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27630391464897275,
+      "rollout_rmse": 0.0027793420254295337,
+      "seed": 10,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.41708268580722446,
+      "rollout_rmse": 0.001255726009584329,
+      "seed": 11,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3018482635682789,
+      "rollout_rmse": 0.0013534103641412892,
+      "seed": 12,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.6232461537755082,
+      "rollout_rmse": 0.0026862329024093723,
+      "seed": 13,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.568352008259195,
+      "rollout_rmse": 0.0011632398640677752,
+      "seed": 14,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.545606617242944,
+      "rollout_rmse": 0.00476862365171519,
+      "seed": 15,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27912867454235474,
+      "rollout_rmse": 0.0019789977433225456,
+      "seed": 16,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4222611071681801,
+      "rollout_rmse": 0.0033293548365262745,
+      "seed": 17,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5788512875679004,
+      "rollout_rmse": 0.002083497156897779,
+      "seed": 18,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.8803916167211093,
+      "rollout_rmse": 0.0031557227916566544,
+      "seed": 19,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.37025470271061106,
+      "rollout_rmse": 0.007369497005628585,
+      "seed": 0,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6583067423624777,
+      "rollout_rmse": 0.0034442172365016137,
+      "seed": 1,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7029416013189684,
+      "rollout_rmse": 0.005279044029837011,
+      "seed": 2,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 1.019084426340344,
+      "rollout_rmse": 0.004491471035798774,
+      "seed": 3,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6447890195646804,
+      "rollout_rmse": 0.003008636771569788,
+      "seed": 4,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5153412143961629,
+      "rollout_rmse": 0.003551631686808989,
+      "seed": 5,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.418842970783752,
+      "rollout_rmse": 0.004374086133224499,
+      "seed": 6,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.475080431607361,
+      "rollout_rmse": 0.0057828315916891365,
+      "seed": 7,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5527710878955236,
+      "rollout_rmse": 0.0031790194742768517,
+      "seed": 8,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5197015259211533,
+      "rollout_rmse": 0.0036237977932507114,
+      "seed": 9,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.34050386718100206,
+      "rollout_rmse": 0.002402407044130931,
+      "seed": 10,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3963379189651327,
+      "rollout_rmse": 0.0016554095293641058,
+      "seed": 11,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3602298891736015,
+      "rollout_rmse": 0.0023153044041102273,
+      "seed": 12,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6870880868959033,
+      "rollout_rmse": 0.003128406373896234,
+      "seed": 13,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.563760535507029,
+      "rollout_rmse": 0.0019094115525521258,
+      "seed": 14,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7186554410543817,
+      "rollout_rmse": 0.004610542134314886,
+      "seed": 15,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.31041848440400854,
+      "rollout_rmse": 0.0015274070895696789,
+      "seed": 16,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.4548964356397493,
+      "rollout_rmse": 0.005078621437007752,
+      "seed": 17,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6007384991955697,
+      "rollout_rmse": 0.0016851527459343831,
+      "seed": 18,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7309878560723304,
+      "rollout_rmse": 0.0024143064309184096,
+      "seed": 19,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4509488617885253,
+      "rollout_rmse": 0.008178654048683108,
+      "seed": 0,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.883029682251841,
+      "rollout_rmse": 0.003891108218189991,
+      "seed": 1,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8551690923202767,
+      "rollout_rmse": 0.006532079955278526,
+      "seed": 2,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.9716502492071466,
+      "rollout_rmse": 0.00580904689071097,
+      "seed": 3,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6018984715848881,
+      "rollout_rmse": 0.0034307916698688118,
+      "seed": 4,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4853871888900258,
+      "rollout_rmse": 0.002680894350998779,
+      "seed": 5,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6089972916873457,
+      "rollout_rmse": 0.0035276710486033818,
+      "seed": 6,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5457944024696881,
+      "rollout_rmse": 0.0044038413244398555,
+      "seed": 7,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.49453792148650005,
+      "rollout_rmse": 0.0037724283180747896,
+      "seed": 8,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.43055280338271673,
+      "rollout_rmse": 0.0035470447149384145,
+      "seed": 9,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5308763059306921,
+      "rollout_rmse": 0.003135284287566754,
+      "seed": 10,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4087663243154059,
+      "rollout_rmse": 0.002254139222055789,
+      "seed": 11,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4084045373322038,
+      "rollout_rmse": 0.002786514240633239,
+      "seed": 12,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6411364304851127,
+      "rollout_rmse": 0.003517649856270971,
+      "seed": 13,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6301200964497362,
+      "rollout_rmse": 0.003149760193544367,
+      "seed": 14,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8167150646241751,
+      "rollout_rmse": 0.0035059699362177724,
+      "seed": 15,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.42272051177834286,
+      "rollout_rmse": 0.0038955948328243443,
+      "seed": 16,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.39620156652798877,
+      "rollout_rmse": 0.004063374962236852,
+      "seed": 17,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.7399503346726264,
+      "rollout_rmse": 0.0018388228510640054,
+      "seed": 18,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8445257845435868,
+      "rollout_rmse": 0.004087797614380637,
+      "seed": 19,
+      "training_seed": 2029
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2646370678296683,
+      "rollout_rmse": 0.0009052872620708753,
+      "seed": 0,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4412552909163278,
+      "rollout_rmse": 0.0007467601686336946,
+      "seed": 1,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.4100212097793223,
+      "rollout_rmse": 0.0011430221122909745,
+      "seed": 2,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.256478865250057,
+      "rollout_rmse": 0.0009098565730477446,
+      "seed": 3,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3405793747482701,
+      "rollout_rmse": 0.0015498513246322498,
+      "seed": 4,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.5513763211769646,
+      "rollout_rmse": 0.0009479793883990556,
+      "seed": 5,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2795503686323476,
+      "rollout_rmse": 0.0009686426781117163,
+      "seed": 6,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6903987900383712,
+      "rollout_rmse": 0.0024382159156890993,
+      "seed": 7,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.21747944785756582,
+      "rollout_rmse": 0.0009146257834163438,
+      "seed": 8,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2896345958551817,
+      "rollout_rmse": 0.0013440657740555906,
+      "seed": 9,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.19531249576563423,
+      "rollout_rmse": 0.0006683879003519493,
+      "seed": 10,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.23425576293486272,
+      "rollout_rmse": 0.0009918578879721778,
+      "seed": 11,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.2561324520709364,
+      "rollout_rmse": 0.001199195974489403,
+      "seed": 12,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.26473560155204956,
+      "rollout_rmse": 0.001407880023310306,
+      "seed": 13,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.6047445660491378,
+      "rollout_rmse": 0.0006022173186808295,
+      "seed": 14,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.43259977194933613,
+      "rollout_rmse": 0.0011721238902909627,
+      "seed": 15,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.29557428835730565,
+      "rollout_rmse": 0.0014704752694926445,
+      "seed": 16,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.33690044647468576,
+      "rollout_rmse": 0.0010569143292881316,
+      "seed": 17,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.3262035744890751,
+      "rollout_rmse": 0.0009127275250015631,
+      "seed": 18,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 15,
+      "persistence_baseline_rmse": 0.640235690179271,
+      "rollout_rmse": 0.002050828771683214,
+      "seed": 19,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.32351223406838175,
+      "rollout_rmse": 0.0007897571722727507,
+      "seed": 0,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4451681534439166,
+      "rollout_rmse": 0.0014190351289141952,
+      "seed": 1,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.7477100814650286,
+      "rollout_rmse": 0.0018276945561951374,
+      "seed": 2,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5371918648687988,
+      "rollout_rmse": 0.000797365018370726,
+      "seed": 3,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5162320180610362,
+      "rollout_rmse": 0.0011733416419058746,
+      "seed": 4,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5130482171617423,
+      "rollout_rmse": 0.0017627002649406335,
+      "seed": 5,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2899074863295707,
+      "rollout_rmse": 0.0010766464037863341,
+      "seed": 6,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5477821496516925,
+      "rollout_rmse": 0.00213002036498472,
+      "seed": 7,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.2406487226628162,
+      "rollout_rmse": 0.001706587380655753,
+      "seed": 8,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3148115784842654,
+      "rollout_rmse": 0.0015438475987557987,
+      "seed": 9,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27630391464897275,
+      "rollout_rmse": 0.000898665420922486,
+      "seed": 10,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.41708268580722446,
+      "rollout_rmse": 0.0018174485926901948,
+      "seed": 11,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.3018482635682789,
+      "rollout_rmse": 0.0015528338402298028,
+      "seed": 12,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.6232461537755082,
+      "rollout_rmse": 0.0014038814911385565,
+      "seed": 13,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.568352008259195,
+      "rollout_rmse": 0.0012521888233386535,
+      "seed": 14,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.545606617242944,
+      "rollout_rmse": 0.0013625360567425275,
+      "seed": 15,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.27912867454235474,
+      "rollout_rmse": 0.0014451255139479276,
+      "seed": 16,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.4222611071681801,
+      "rollout_rmse": 0.0008440082668961129,
+      "seed": 17,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.5788512875679004,
+      "rollout_rmse": 0.0008413828751370337,
+      "seed": 18,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 30,
+      "persistence_baseline_rmse": 0.8803916167211093,
+      "rollout_rmse": 0.002421931619412298,
+      "seed": 19,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.37025470271061106,
+      "rollout_rmse": 0.0011885392460615507,
+      "seed": 0,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6583067423624777,
+      "rollout_rmse": 0.0016626234479163984,
+      "seed": 1,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7029416013189684,
+      "rollout_rmse": 0.001601815748451012,
+      "seed": 2,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 1.019084426340344,
+      "rollout_rmse": 0.0009412792959859174,
+      "seed": 3,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6447890195646804,
+      "rollout_rmse": 0.001486242549267927,
+      "seed": 4,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5153412143961629,
+      "rollout_rmse": 0.001869551209241213,
+      "seed": 5,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.418842970783752,
+      "rollout_rmse": 0.0014153690321335338,
+      "seed": 6,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.475080431607361,
+      "rollout_rmse": 0.0019734117994501146,
+      "seed": 7,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5527710878955236,
+      "rollout_rmse": 0.0013964342098967937,
+      "seed": 8,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.5197015259211533,
+      "rollout_rmse": 0.002137529576271332,
+      "seed": 9,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.34050386718100206,
+      "rollout_rmse": 0.0015760419882021124,
+      "seed": 10,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3963379189651327,
+      "rollout_rmse": 0.0015450142669019436,
+      "seed": 11,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.3602298891736015,
+      "rollout_rmse": 0.0017490915411190486,
+      "seed": 12,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6870880868959033,
+      "rollout_rmse": 0.0018003128148547168,
+      "seed": 13,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.563760535507029,
+      "rollout_rmse": 0.0017419652676198298,
+      "seed": 14,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7186554410543817,
+      "rollout_rmse": 0.0015806697108821375,
+      "seed": 15,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.31041848440400854,
+      "rollout_rmse": 0.001583687072434193,
+      "seed": 16,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.4548964356397493,
+      "rollout_rmse": 0.0009714243930363083,
+      "seed": 17,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.6007384991955697,
+      "rollout_rmse": 0.0013869703021550373,
+      "seed": 18,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 60,
+      "persistence_baseline_rmse": 0.7309878560723304,
+      "rollout_rmse": 0.0021289559341516667,
+      "seed": 19,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4509488617885253,
+      "rollout_rmse": 0.0013298588104725193,
+      "seed": 0,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.883029682251841,
+      "rollout_rmse": 0.0015574184820218012,
+      "seed": 1,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8551690923202767,
+      "rollout_rmse": 0.0018517237791269988,
+      "seed": 2,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.9716502492071466,
+      "rollout_rmse": 0.001382529539203846,
+      "seed": 3,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6018984715848881,
+      "rollout_rmse": 0.0020653699710683694,
+      "seed": 4,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4853871888900258,
+      "rollout_rmse": 0.0018022418236892759,
+      "seed": 5,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6089972916873457,
+      "rollout_rmse": 0.001693020438906277,
+      "seed": 6,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5457944024696881,
+      "rollout_rmse": 0.0019071257827979696,
+      "seed": 7,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.49453792148650005,
+      "rollout_rmse": 0.001918557806377448,
+      "seed": 8,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.43055280338271673,
+      "rollout_rmse": 0.001900791699429742,
+      "seed": 9,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.5308763059306921,
+      "rollout_rmse": 0.0019254892225694792,
+      "seed": 10,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4087663243154059,
+      "rollout_rmse": 0.0018426303545382482,
+      "seed": 11,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.4084045373322038,
+      "rollout_rmse": 0.0018419751695442689,
+      "seed": 12,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6411364304851127,
+      "rollout_rmse": 0.00206562255940557,
+      "seed": 13,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.6301200964497362,
+      "rollout_rmse": 0.0018181309765252038,
+      "seed": 14,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8167150646241751,
+      "rollout_rmse": 0.001569033738731666,
+      "seed": 15,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.42272051177834286,
+      "rollout_rmse": 0.002082651739538865,
+      "seed": 16,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.39620156652798877,
+      "rollout_rmse": 0.0015009764411758257,
+      "seed": 17,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.7399503346726264,
+      "rollout_rmse": 0.0014676021190854485,
+      "seed": 18,
+      "training_seed": 2030
+    },
+    {
+      "horizon": 120,
+      "persistence_baseline_rmse": 0.8445257845435868,
+      "rollout_rmse": 0.0021964816079521163,
+      "seed": 19,
+      "training_seed": 2030
+    }
+  ],
+  "summary": [
+    {
+      "horizon": 15,
+      "matrix_cells": 100,
+      "mean_model_rmse": 0.0016920527678982236,
+      "mean_persistence_rmse": 0.36640529909531855,
+      "paired_model_wins": 100
+    },
+    {
+      "horizon": 30,
+      "matrix_cells": 100,
+      "mean_model_rmse": 0.0022117211519736752,
+      "mean_persistence_rmse": 0.4684542417749459,
+      "paired_model_wins": 100
+    },
+    {
+      "horizon": 60,
+      "matrix_cells": 100,
+      "mean_model_rmse": 0.0025988058584378517,
+      "mean_persistence_rmse": 0.5520365368494872,
+      "paired_model_wins": 100
+    },
+    {
+      "horizon": 120,
+      "matrix_cells": 100,
+      "mean_model_rmse": 0.0028887565827279632,
+      "mean_persistence_rmse": 0.6083691460864412,
+      "paired_model_wins": 100
+    }
+  ]
+}
