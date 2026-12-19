@@ -1,5 +1,11 @@
 # Latent Dynamics Benchmark
 
+**Reference benchmark** · Synthetic linear transition identification
+
+**Verification:** Seeded matrix, raw JSON and CSV · [GitHub Actions](https://github.com/MonikaDvorackova/latent-dynamics-bench/actions)
+
+[Research engineering portfolio](https://github.com/MonikaDvorackova)
+
 A standard-library-only, reproducible reference benchmark for fitting a compact transition model from action-state trajectories and measuring multi-step rollout error.
 
 ## Run
